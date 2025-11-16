@@ -1,0 +1,10 @@
+artifact_location: file:///c:/Users/pc/Desktop/ai/ml-flow-complete/DL-MLFlow/mlruns/626581828546355488/models/m-4c1e419e94004af18367761b694ae0c4/artifacts
+creation_timestamp: 1763312367833
+experiment_id: '626581828546355488'
+last_updated_timestamp: 1763312377340
+model_id: m-4c1e419e94004af18367761b694ae0c4
+model_type: null
+name: model
+source_run_id: 3bc000febcd644a1937f164705cd340c
+status: 2
+status_message: null

@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/pc/Desktop/ai/ml-flow-complete/DL-MLFlow/mlruns/626581828546355488/93e848aa43ed4bb7930234aec415199b/artifacts
+end_time: 1763312729477
+entry_point_name: ''
+experiment_id: '626581828546355488'
+lifecycle_stage: active
+run_id: 93e848aa43ed4bb7930234aec415199b
+run_name: rumbling-ape-865
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763312716120
+status: 3
+tags: []
+user_id: pc

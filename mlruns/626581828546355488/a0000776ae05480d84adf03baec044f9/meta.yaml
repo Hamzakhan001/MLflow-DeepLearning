@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/pc/Desktop/ai/ml-flow-complete/DL-MLFlow/mlruns/626581828546355488/a0000776ae05480d84adf03baec044f9/artifacts
+end_time: 1763311900787
+entry_point_name: ''
+experiment_id: '626581828546355488'
+lifecycle_stage: active
+run_id: a0000776ae05480d84adf03baec044f9
+run_name: bedecked-worm-492
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763311885103
+status: 3
+tags: []
+user_id: pc

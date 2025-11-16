@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/pc/Desktop/ai/ml-flow-complete/DL-MLFlow/mlruns/626581828546355488/6ec71cd6b4174b22a08e81668f8295eb/artifacts
+end_time: 1763311593812
+entry_point_name: ''
+experiment_id: '626581828546355488'
+lifecycle_stage: active
+run_id: 6ec71cd6b4174b22a08e81668f8295eb
+run_name: kindly-snake-747
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763311580545
+status: 3
+tags: []
+user_id: pc

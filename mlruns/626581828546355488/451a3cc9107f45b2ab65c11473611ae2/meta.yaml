@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/pc/Desktop/ai/ml-flow-complete/DL-MLFlow/mlruns/626581828546355488/451a3cc9107f45b2ab65c11473611ae2/artifacts
+end_time: 1763311915925
+entry_point_name: ''
+experiment_id: '626581828546355488'
+lifecycle_stage: active
+run_id: 451a3cc9107f45b2ab65c11473611ae2
+run_name: agreeable-bass-727
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763311901175
+status: 3
+tags: []
+user_id: pc

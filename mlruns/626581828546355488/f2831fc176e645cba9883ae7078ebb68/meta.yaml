@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/pc/Desktop/ai/ml-flow-complete/DL-MLFlow/mlruns/626581828546355488/f2831fc176e645cba9883ae7078ebb68/artifacts
+end_time: 1763311944790
+entry_point_name: ''
+experiment_id: '626581828546355488'
+lifecycle_stage: active
+run_id: f2831fc176e645cba9883ae7078ebb68
+run_name: learned-bat-960
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763311884433
+status: 4
+tags: []
+user_id: pc

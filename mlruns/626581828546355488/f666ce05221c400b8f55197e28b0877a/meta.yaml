@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/pc/Desktop/ai/ml-flow-complete/DL-MLFlow/mlruns/626581828546355488/f666ce05221c400b8f55197e28b0877a/artifacts
+end_time: 1763311930020
+entry_point_name: ''
+experiment_id: '626581828546355488'
+lifecycle_stage: active
+run_id: f666ce05221c400b8f55197e28b0877a
+run_name: wistful-dove-473
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763311916263
+status: 3
+tags: []
+user_id: pc

@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/pc/Desktop/ai/ml-flow-complete/DL-MLFlow/mlruns/626581828546355488/af5d55a8cf5942a09cc7661dad838ecf/artifacts
+end_time: 1763311072508
+entry_point_name: ''
+experiment_id: '626581828546355488'
+lifecycle_stage: active
+run_id: af5d55a8cf5942a09cc7661dad838ecf
+run_name: sincere-smelt-993
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763311072396
+status: 4
+tags: []
+user_id: pc

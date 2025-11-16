@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/pc/Desktop/ai/ml-flow-complete/DL-MLFlow/mlruns/626581828546355488/90ef9369acd248e99c8c215225cf9891/artifacts
+end_time: 1763312388839
+entry_point_name: ''
+experiment_id: '626581828546355488'
+lifecycle_stage: active
+run_id: 90ef9369acd248e99c8c215225cf9891
+run_name: rumbling-lark-177
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763312377695
+status: 3
+tags: []
+user_id: pc

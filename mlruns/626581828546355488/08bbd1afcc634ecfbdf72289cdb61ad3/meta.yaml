@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/pc/Desktop/ai/ml-flow-complete/DL-MLFlow/mlruns/626581828546355488/08bbd1afcc634ecfbdf72289cdb61ad3/artifacts
+end_time: 1763312742560
+entry_point_name: ''
+experiment_id: '626581828546355488'
+lifecycle_stage: active
+run_id: 08bbd1afcc634ecfbdf72289cdb61ad3
+run_name: righteous-worm-332
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763312676336
+status: 3
+tags: []
+user_id: pc

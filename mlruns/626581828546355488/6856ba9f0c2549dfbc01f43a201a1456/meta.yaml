@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/pc/Desktop/ai/ml-flow-complete/DL-MLFlow/mlruns/626581828546355488/6856ba9f0c2549dfbc01f43a201a1456/artifacts
+end_time: 1763312171678
+entry_point_name: ''
+experiment_id: '626581828546355488'
+lifecycle_stage: active
+run_id: 6856ba9f0c2549dfbc01f43a201a1456
+run_name: polite-mouse-311
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763312155990
+status: 3
+tags: []
+user_id: pc

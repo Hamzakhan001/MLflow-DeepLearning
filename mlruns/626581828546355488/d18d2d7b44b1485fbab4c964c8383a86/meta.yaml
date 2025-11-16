@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/pc/Desktop/ai/ml-flow-complete/DL-MLFlow/mlruns/626581828546355488/d18d2d7b44b1485fbab4c964c8383a86/artifacts
+end_time: 1763310879601
+entry_point_name: ''
+experiment_id: '626581828546355488'
+lifecycle_stage: active
+run_id: d18d2d7b44b1485fbab4c964c8383a86
+run_name: valuable-deer-779
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763310879338
+status: 4
+tags: []
+user_id: pc

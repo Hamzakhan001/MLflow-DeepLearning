@@ -1,0 +1,14 @@
+artifact_uri: file:///c:/Users/pc/Desktop/ai/ml-flow-complete/DL-MLFlow/mlruns/626581828546355488/f7b2883aebc54c7eb887f4b3efab81dc/artifacts
+end_time: 1763312409652
+entry_point_name: ''
+experiment_id: '626581828546355488'
+lifecycle_stage: active
+run_id: f7b2883aebc54c7eb887f4b3efab81dc
+run_name: learned-stork-475
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1763312349894
+status: 3
+tags: []
+user_id: pc
